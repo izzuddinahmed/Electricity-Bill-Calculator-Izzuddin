@@ -67,7 +67,6 @@ public class MainActivity extends AppCompatActivity {
             }
         });
 
-        // hehe
         // 4. Setup Calculate Button
         btnCalculate.setOnClickListener(new View.OnClickListener() {
             @Override
